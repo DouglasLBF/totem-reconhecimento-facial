@@ -1,0 +1,13 @@
+--Preciso de um sistema de reconhecimento facial de alta precisao, não sei por onde começar 
+
+--Na minha empresa eu tenho 4000 funcionários 
+
+--Preciso de um sistema em que cadastre as fotos do usuário e necessito saber onde salvar essas fotos os dados do usuário vai para um banco postgres 
+
+--Na minha empresa vou ter um totem com monitor e webcam para que quando o usuário apresente o rosto identifique e salve o horário em que ele passou no banco de dados , equanto não passar ninguém durante 3seg ele deve ficar passando slide na tela 
+
+
+Ja tenho o pyton instalado no computador e placa de video , crie uma pasta para o projeto na area de trabalho e instale o que for necessário para que funcione 
+
+
+pg_ctl.exe register -N "PostgreSQL" -U "NT AUTHORITY\NetworkService" -D "E:\postgres\data" -w
