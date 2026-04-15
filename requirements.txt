@@ -1,0 +1,8 @@
+opencv-contrib-python
+onnxruntime-gpu
+numpy
+sqlalchemy
+psycopg2-binary
+python-dotenv
+pillow
+requests
